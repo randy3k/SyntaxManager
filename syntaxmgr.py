@@ -9,7 +9,7 @@ class SyntaxMgrCriteria():
         self.S = S
 
     def apply(self, view):
-        settings = self.S.get("settings", [])
+        settings = self.S.get("settings", dict())
         for key, value in settings.items():
             view.settings().set(key, value)
 
